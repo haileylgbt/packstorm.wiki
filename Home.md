@@ -4,7 +4,7 @@ Welcome to the wiki! Here you can learn about the program and its innovative fea
 ## Getting started
 New to packstorm? Read these pages first!
 
-### [Installation](github.com/haileylgbt/packstorm/wiki/Installation)
+### [Installation](Installation)
 Computers are weird things, so this tutorial shows you how to get the program even if you know nothing about computers!
 ### [Tour](https://github.com/haileylgbt/packstorm/wiki/Tour)
 This page will show you around the packstorm interface, what all those buttons do and some handy keyboard shortcuts!
